@@ -393,7 +393,7 @@ I will call it in the ***fragment_mig21bis_radarcontrol.xml***
 ```
 
 if you start your app, you will see that:
-![background in app](device-2018-10-20-140553.png)
+[[device-2018-10-20-140553.png|alt=background in app]]
 
 now will add the layout/cells over the background, in the "container" part, this container will handle buttons and lights. It will be very important with these layouts to to keep the same proportions, what ever the rotation of the screen or the size of the screen.
 
