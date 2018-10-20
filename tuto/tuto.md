@@ -347,16 +347,17 @@ So for the Mig21, I made pictures of the radar panel using animations to have ev
 It is **very important** to not move the camera when you do the screens!
 
 This first image is the "default background" image of the panel, the other images will be cut to put some images over the background image, this is how we will show the different positions of the buttons/lights.
-![default](default.PNG)
-![buttonMiddle](buttonMiddle.PNG)
-![buttonUp](buttonUp.PNG)
-![lights](lights.PNG)
+[[default.PNG|alt=default]]
+[[buttonMiddle.PNG|alt=buttonMiddle]]
+[[buttonUp.PNG|alt=buttonUp]]
+[[lights.PNG|alt=lights]]
 
 for now, we have to cut the images, and make them to have to exact same position, and yes, I use the layers for that ;)
 when I setted the positions, I export the background as jpg, I have now ***mig21bis_radarpanel_bkg.jpg*** that I will put in *..\CockpitPP\app\src\main\res\drawable-mdpi*
 
 I will also notice I removed the useless border to have a perfect and logical fit in the screen
-![lights](Mig21Bis_radarPanel_bkg.jpg)
+
+[[Mig21Bis_radarPanel_bkg.jpg|alt=lights]]
 I will call it in the ***fragment_mig21bis_radarcontrol.xml***
 ```xml
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -403,7 +404,7 @@ Doing that, I strongly recommend to add colors at each layout, why? Because it w
 
 It gives me something like that:
 
-![defaultBackgroundWithCellsToCut](device-2018-10-20-142933.png)
+[[device-2018-10-20-142933.png|alt=defaultBackgroundWithCellsToCut]]
 
 Here is the code to show how I did:
 ```xml
@@ -509,7 +510,8 @@ Here is the code to show how I did:
 Now I'm making a screenshot of this view, I import it in a new layer (in photoshop or whatever else you want), it gives me the limits the cut the the other images for the differents positions of the buttons/lights.
 
 So now I have that:
-![assets](assets.PNG)
+
+[[assets.PNG|alt=assets]]
 **Remember for the name in ressources in Android: no uppercase and no special character!**
 
 Let's add theses images in the ***fragment_mig21bis_radarcontrol.xml***
