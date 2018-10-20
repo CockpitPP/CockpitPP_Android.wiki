@@ -1,5 +1,3 @@
-# How to add a panel to Cockpit++ (Android)
-
 This guide is made to explain how to implement a panel for Cockpit++.
 
 To illustrate this guide I'm developping the radar management panel of the Mig-21.
