@@ -345,17 +345,17 @@ So for the Mig21, I made pictures of the radar panel using animations to have ev
 It is **very important** to not move the camera when you do the screens!
 
 This first image is the "default background" image of the panel, the other images will be cut to put some images over the background image, this is how we will show the different positions of the buttons/lights.
-[[default.PNG|alt=default]]
-[[buttonMiddle.PNG|alt=buttonMiddle]]
-[[buttonUp.PNG|alt=buttonUp]]
-[[lights.PNG|alt=lights]]
+[[tuto/default.PNG|alt=default]]
+[[tuto/buttonMiddle.PNG|alt=buttonMiddle]]
+[[tuto/buttonUp.PNG|alt=buttonUp]]
+[[tuto/lights.PNG|alt=lights]]
 
 for now, we have to cut the images, and make them to have to exact same position, and yes, I use the layers for that ;)
 when I setted the positions, I export the background as jpg, I have now ***mig21bis_radarpanel_bkg.jpg*** that I will put in *..\CockpitPP\app\src\main\res\drawable-mdpi*
 
 I will also notice I removed the useless border to have a perfect and logical fit in the screen
 
-[[Mig21Bis_radarPanel_bkg.jpg|alt=lights]]
+[[tuto/Mig21Bis_radarPanel_bkg.jpg|alt=lights]]
 I will call it in the ***fragment_mig21bis_radarcontrol.xml***
 ```xml
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -392,7 +392,7 @@ I will call it in the ***fragment_mig21bis_radarcontrol.xml***
 ```
 
 if you start your app, you will see that:
-[[device-2018-10-20-140553.png|alt=background in app]]
+[[tuto/device-2018-10-20-140553.png|alt=background in app]]
 
 now will add the layout/cells over the background, in the "container" part, this container will handle buttons and lights. It will be very important with these layouts to to keep the same proportions, what ever the rotation of the screen or the size of the screen.
 
@@ -402,7 +402,7 @@ Doing that, I strongly recommend to add colors at each layout, why? Because it w
 
 It gives me something like that:
 
-[[device-2018-10-20-142933.png|alt=defaultBackgroundWithCellsToCut]]
+[[tuto/device-2018-10-20-142933.png|alt=defaultBackgroundWithCellsToCut]]
 
 Here is the code to show how I did:
 ```xml
@@ -509,7 +509,7 @@ Now I'm making a screenshot of this view, I import it in a new layer (in photosh
 
 So now I have that:
 
-[[assets.PNG|alt=assets]]
+[[tuto/assets.PNG|alt=assets]]
 **Remember for the name in ressources in Android: no uppercase and no special character!**
 
 Let's add theses images in the ***fragment_mig21bis_radarcontrol.xml***
